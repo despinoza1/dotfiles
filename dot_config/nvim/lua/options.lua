@@ -25,7 +25,7 @@ opt.relativenumber = true
 
 opt.wrap = true
 opt.scrolloff = 999
-opt.colorcolumn = "99"
+opt.colorcolumn = "88"
 
 -- CMD Line
 opt.hidden = true
