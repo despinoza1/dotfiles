@@ -30,25 +30,4 @@ return {
       })
     end,
   },
-
-  {
-    "olimorris/codecompanion.nvim",
-    dependencies = {
-      "nvim-lua/plenary.nvim",
-      "nvim-treesitter/nvim-treesitter",
-    },
-    opts = {
-      interactions = {
-        chat = {
-          adapter = {
-            name = "opencode",
-            model = "xolotl/qwen/qwen3-coder-30b",
-          },
-        },
-      },
-      opts = {
-        log_level = "DEBUG",
-      },
-    },
-  },
 }
