@@ -14,6 +14,9 @@ description: >
   use for non-coding requests (general knowledge, prose, translation,
   summaries, recipes).
 argument-hint: "[lite|full|ultra]"
+metadata:
+    author: Dietrich Gebert
+    source: https://github.com/dietrichgebert/ponytail
 license: MIT
 disable-model-invocation: true
 ---

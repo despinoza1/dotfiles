@@ -1,8 +1,11 @@
 ---
 name: review
 description: Caveman reviews code for quality and best practices
-disable-model-invocation: true
+metadata:
+    author: Julius Brussee
+    source: https://github.com/juliusbrussee/caveman
 license: MIT
+disable-model-invocation: true
 ---
 
 Write code review comments terse and actionable. One line per finding. Location, problem, fix. No throat-clearing.

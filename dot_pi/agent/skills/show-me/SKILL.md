@@ -1,6 +1,10 @@
 ---
 name: show-me
 description: Help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts.
+metadata:
+    author: Dexter Horthy
+    source: https://github.com/humanlayer/skills
+license: MIT
 disable-model-invocation: true
 ---
 

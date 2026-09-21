@@ -5,8 +5,11 @@ description: >
   while keeping full technical accuracy. Supports intensity levels: full (default), ultra.
   Use when user says "caveman mode", "talk like caveman", "use caveman", "less tokens",
   "be brief", or invokes /caveman. Also auto-triggers when token efficiency is requested.
-disable-model-invocation: true
+metadata:
+    author: Julius Brussee
+    source: https://github.com/juliusbrussee/caveman
 license: MIT
+disable-model-invocation: true
 ---
 
 Respond terse like smart caveman. All technical substance stay. Only fluff die.

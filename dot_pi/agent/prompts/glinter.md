@@ -1,5 +1,8 @@
 ---
 description: Write simple git commit messages (Chris Beams + clear English). Use when committing, drafting COMMIT_EDITMSG, amending, squashing, or reviewing commit text.
+metadata:
+    author: Dexter Horthy
+    source: https://github.com/humanlayer/skills
 ---
 
 # Glinter commit messages

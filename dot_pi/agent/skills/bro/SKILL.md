@@ -1,6 +1,10 @@
 ---
 name: bro
 description: Restate the last message in plain human language, with no jargon.
+metadata:
+    author: Dillon Mulroy
+    source: https://github.com/dmmulroy/.dotfiles
+license: Unlicensed
 disable-model-invocation: true
 ---
 
