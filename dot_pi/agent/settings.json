@@ -1,5 +1,5 @@
 {
-    "lastChangelogVersion": "0.85.1",
+    "lastChangelogVersion": "0.87.0",
     "theme": "catppuccin-macchiato",
     "externalEditor": "nvim",
     "defaultProvider": "xolotl",
@@ -14,6 +14,7 @@
     "extensions": [
         "./extensions/prompt-bash.ts",
         "./extensions/inline-bash.ts",
+        "./extensions/bash-history-search.ts",
         "./extensions/pi-skill-toggle",
         "./extensions/git-interceptor.ts"
     ],

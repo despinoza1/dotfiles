@@ -27,7 +27,10 @@
             "tail *": "allow",
             "ls *": "allow",
             "grep *": "allow",
+            "rg *": "allow",
             "find *": "allow",
+            "nl *": "allow",
+            "wc *": "allow",
             "git status *": "allow",
             "git --no-pager status *": "allow",
             "git diff *": "allow",
@@ -42,6 +45,10 @@
             "git --no-pager blame *": "allow",
             "rm -rf *": "deny",
             "sudo *": "deny"
+        },
+        "external_directory_read": {
+            "~/.pi/agent/*": "allow",
+            "~/.local/share/pi/*": "allow"
         },
         "external_directory": "ask"
     }
