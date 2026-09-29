@@ -28,6 +28,12 @@
     summary = shortlog -sn --no-merges
     purge = clean -fxfd
 
+    last = cat-file commit HEAD
+
+    conflict = "!c() { if [[ -z \"$1\" ]]; then echo 'Missing branch'; exit 1; else git fetch origin \"$1\" && git branch $(git rev-parse --abbrev-ref HEAD)-bkp && git rebase --no-update-refs origin/\"$1\"; fi; }; c"
+    conflict-review = "!c() { if [[ -z \"$1\" ]]; then branch=$(git rev-parse --abbrev-ref HEAD); else branch=\"$1\"; fi; base=\"$(git merge-base \"$branch\"-bkp \"$branch\")\"; git range-diff $base..\"$branch\"-bkp $base..\"$branch\"; }; c"
+    review = "!c() { if [[ -z \"$1\" ]]; then branch=$(git rev-parse --abbrev-ref HEAD); else branch=\"$1\"; fi; base=\"$(git merge-base origin/\"$branch\" \"$branch\")\"; git range-diff $base..origin/\"$branch\" $base..\"$branch\"; }; c"
+
     pr = !sh -c 'git fetch $1 pull/$2/head:pr-$1-$2 && git checkout pr-$1-$2'
     mr = !sh -c 'git fetch $1 merge-requests/$2/head:mr-$1-$2 && git checkout mr-$1-$2'
 
