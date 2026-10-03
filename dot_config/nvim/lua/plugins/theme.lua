@@ -11,9 +11,6 @@ return {
       vim.cmd("colorscheme catppuccin-frappe")
       local frappe = require("catppuccin.palettes").get_palette("frappe")
 
-      vim.api.nvim_set_hl(0, "CatMantle", { bg = frappe.mantle })
-      vim.api.nvim_set_hl(0, "CatCrustTeal", { bg = frappe.crust, fg = frappe.teal })
-
       vim.api.nvim_set_hl(0, "SpellBad", { underline = true, foreground = frappe.red, bold = true })
       vim.api.nvim_set_hl(0, "SpellCap", { underline = true, foreground = frappe.yellow })
       vim.api.nvim_set_hl(0, "SpellLocal", { underline = true, foreground = frappe.blue })

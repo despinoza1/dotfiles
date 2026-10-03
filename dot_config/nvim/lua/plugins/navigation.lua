@@ -23,6 +23,7 @@ return {
       utils.keymap("n", "<leader><leader>", builtin.buffers, { desc = "Buffers Telescope" })
     end,
   },
+
   {
     "folke/todo-comments.nvim",
     dependencies = {

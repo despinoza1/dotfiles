@@ -341,29 +341,6 @@ return {
   -- Misc
   {
     "williamboman/mason.nvim",
-    opts = {
-      ensured_installed = {
-        "basedpyright",
-        "bash-language-server",
-        "commitlint",
-        "dockerfile-language-server",
-        "hadolint",
-        "isort",
-        "json-lsp",
-        "jupytext",
-        "latexindent",
-        "lua-language-server",
-        "ruff",
-        "shellcheck",
-        "shfmt",
-        "sqlls",
-        "stylua",
-        "taplo",
-        "texlab",
-        "yaml-language-server",
-        "yamlfix",
-        "zls",
-      },
-    },
+    opts = true,
   },
 }
