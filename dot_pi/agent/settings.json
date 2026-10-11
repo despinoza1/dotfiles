@@ -1,6 +1,6 @@
 {
     "lastChangelogVersion": "1.1.0",
-    "theme": "catppuccin-macchiato",
+    "theme": "seoulbones",
     "externalEditor": "nvim",
     "defaultProvider": "xolotl",
     "defaultModel": "qwen/qwen3.8-27b",
@@ -24,7 +24,8 @@
     "enableAnalytics": false,
     "enableInstallTelemetry": false,
     "themes": [
-        "themes/catppuccin-macchiato.json"
+        "themes/catppuccin-macchiato.json",
+        "themes/seoulbones.json"
     ],
     "compaction": {
         "enabled": false,
