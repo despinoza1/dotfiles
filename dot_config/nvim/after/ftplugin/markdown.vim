@@ -11,7 +11,7 @@
 function s:fmt_line(line) abort
   let captures = matchlist(a:line, '\v^\s*(#+)\s+(.*)')
   let hashes = len(captures[1])
-  let indent = repeat('  ', hashes - 1)
+  let indent = repeat(nr2char(160), hashes - 1)  " NBSP
   let title = captures[2]
   return indent .. title
 endfunction
