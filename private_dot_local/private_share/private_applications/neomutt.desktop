@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Neomutt Mail Client
+Comment=A terminal-based email client.
+Exec=ghostty -e /usr/bin/neomutt %u 2>/dev/null
+Icon=mail-client
+Terminal=false
+Type=Application
+Categories=Mail;Network;
+MimeType=x-scheme-handler/mailto/ application/xml;
+StartupNotify=true
