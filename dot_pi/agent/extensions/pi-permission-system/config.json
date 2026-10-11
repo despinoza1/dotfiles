@@ -4,13 +4,17 @@
         "*": "ask",
         "path": {
             "*": "allow",
+            "~/.aws/*": "deny",
             "*.env": "deny",
             "*.env.*": "deny",
             "*.env.example": "allow",
             "credentials": "deny",
             ".git": "deny",
+            "*secret*": "deny",
+            "*.pem": "deny",
             "*.key": "deny",
-            "~/.ssh/*": "deny"
+            "~/.ssh/*": "deny",
+            "~/.gnupg/*": "deny"
         },
         "read": "allow",
         "edit": {
