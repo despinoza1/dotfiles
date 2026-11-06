@@ -25,6 +25,9 @@
         },
         "bash": {
             "*": "ask",
+            "sed *": "allow",
+            "sed -i *": "deny",
+            "sed --in-place *": "deny",
             "echo *": "allow",
             "cat *": "allow",
             "head *": "allow",
@@ -35,6 +38,7 @@
             "find *": "allow",
             "nl *": "allow",
             "wc *": "allow",
+            "base64 *": "allow",
             "git status *": "allow",
             "git --no-pager status *": "allow",
             "git diff *": "allow",

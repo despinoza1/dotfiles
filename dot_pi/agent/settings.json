@@ -1,5 +1,5 @@
 {
-    "lastChangelogVersion": "1.1.0",
+    "lastChangelogVersion": "1.5.0",
     "theme": "seoulbones",
     "externalEditor": "nvim",
     "defaultProvider": "xolotl",
@@ -16,7 +16,8 @@
         "./extensions/inline-bash.ts",
         "./extensions/bash-history-search.ts",
         "./extensions/pi-skill-toggle",
-        "./extensions/git-interceptor.ts"
+        "./extensions/git-interceptor.ts",
+        "./extensions/bloviating.ts"
     ],
     "defaultTools": [
         "+codemode"
@@ -31,5 +32,8 @@
         "enabled": false,
         "reserveTokens": 16384,
         "keepRecentTokens": 20000
+    },
+    "extensionChangelogVersions": {
+        "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0"
     }
 }
