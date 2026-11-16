@@ -1,12 +1,12 @@
 {
-    "lastChangelogVersion": "1.5.0",
+    "$schema": "https://pi.dev/schemas/settings.schema.json",
+    "lastChangelogVersion": "1.7.0",
     "theme": "seoulbones",
     "externalEditor": "nvim",
     "defaultProvider": "xolotl",
     "defaultModel": "qwen/qwen3.8-27b",
     "defaultThinkingLevel": "off",
     "hideThinkingBlock": false,
-    "showCacheMissNotices": true,
     "sessionDir": "~/.local/state/pi/sessions",
     "packages": [
         "npm:@gotgenes/pi-permission-system"
@@ -17,6 +17,7 @@
         "./extensions/bash-history-search.ts",
         "./extensions/pi-skill-toggle",
         "./extensions/git-interceptor.ts",
+        "./extensions/nocd.ts",
         "./extensions/bloviating.ts"
     ],
     "defaultTools": [
@@ -33,7 +34,16 @@
         "reserveTokens": 16384,
         "keepRecentTokens": 20000
     },
+    "notices": {
+        "cacheMisses": true,
+        "cacheWarming": true,
+        "compactionCosts": true,
+        "reasoningDrops": true
+    },
+    "terminal": {
+        "showTerminalProgress": true
+    },
     "extensionChangelogVersions": {
-        "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0"
+        "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.0"
     }
 }

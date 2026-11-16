@@ -38,6 +38,7 @@
             "find *": "allow",
             "nl *": "allow",
             "wc *": "allow",
+            "sort": "allow",
             "base64 *": "allow",
             "git status *": "allow",
             "git --no-pager status *": "allow",

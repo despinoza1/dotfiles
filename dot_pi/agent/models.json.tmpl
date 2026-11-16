@@ -1,4 +1,5 @@
 {
+    "$schema": "https://pi.dev/schemas/models.schema.json",
     "providers": {
         "xolotl": {
             "baseUrl": "{{ .llm.url }}",
@@ -22,6 +23,7 @@
                     "maxTokens": 65536,
                     "reasoning": true,
                     "thinkingLevelMap": {
+                        "off": null,
                         "minimal": null,
                         "low": "low",
                         "medium": "medium",
@@ -31,10 +33,24 @@
                     }
                 },
                 {
-                    "id": "qwen/qwen3-coder-30b",
-                    "name": "Qwen 3 Coder",
-                    "contextWindow": 262144,
-                    "maxTokens": 65536
+                    "id": "thinkingmachines/inkling-2-mini",
+                    "name": "Inkling 2",
+                    "reasoning": true,
+                    "input": [
+                        "text",
+                        "image"
+                    ],
+                    "contextWindow": 1048576,
+                    "maxTokens": 65536,
+                    "thinkingLevelMap": {
+                        "off": null,
+                        "minimal": null,
+                        "low": null,
+                        "medium": null,
+                        "high": "high",
+                        "xhigh": null,
+                        "max": null
+                    }
                 },
                 {
                     "id": "google/gemma-4-e4b",
@@ -57,6 +73,7 @@
                     "maxTokens": 65536,
                     "reasoning": true,
                     "thinkingLevelMap": {
+                        "off": null,
                         "minimal": null,
                         "low": "low",
                         "medium": "medium",
