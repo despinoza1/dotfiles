@@ -2,6 +2,6 @@
     "name": "pi-extensions",
     "private": true,
     "dependencies": {
-        "@gotgenes/pi-permission-system": "^46.1.0"
+        "@gotgenes/pi-permission-system": "^46.1.1"
     }
 }

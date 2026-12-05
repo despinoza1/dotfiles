@@ -13,21 +13,21 @@
                     "maxTokens": 32768
                 },
                 {
-                    "id": "qwen/qwen3.8-27b",
-                    "name": "Qwen 3.8",
+                    "id": "qwen/qwen4-35b-a3b",
+                    "name": "Qwen 4",
                     "input": [
                         "text",
                         "image"
                     ],
-                    "contextWindow": 262144,
-                    "maxTokens": 65536,
+                    "contextWindow": 1048576,
+                    "maxTokens": 262144,
                     "reasoning": true,
                     "thinkingLevelMap": {
-                        "off": null,
+                        "off": "none",
                         "minimal": null,
                         "low": "low",
-                        "medium": "medium",
-                        "high": null,
+                        "medium": null,
+                        "high": "high",
                         "xhigh": "xhigh",
                         "max": null
                     }
@@ -43,12 +43,12 @@
                     "contextWindow": 1048576,
                     "maxTokens": 65536,
                     "thinkingLevelMap": {
-                        "off": null,
-                        "minimal": null,
-                        "low": null,
-                        "medium": null,
+                        "off": "none",
+                        "minimal": "minimal",
+                        "low": "low",
+                        "medium": "medium",
                         "high": "high",
-                        "xhigh": null,
+                        "xhigh": "xhigh",
                         "max": null
                     }
                 },

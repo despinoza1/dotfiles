@@ -1,10 +1,10 @@
 {
     "$schema": "https://pi.dev/schemas/settings.schema.json",
-    "lastChangelogVersion": "1.7.0",
+    "lastChangelogVersion": "1.8.0",
     "theme": "seoulbones",
     "externalEditor": "nvim",
     "defaultProvider": "xolotl",
-    "defaultModel": "qwen/qwen3.8-27b",
+    "defaultModel": "qwen/qwen4-35b-a3b",
     "defaultThinkingLevel": "off",
     "hideThinkingBlock": false,
     "sessionDir": "~/.local/state/pi/sessions",
@@ -44,6 +44,7 @@
         "showTerminalProgress": true
     },
     "extensionChangelogVersions": {
-        "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.0"
+        "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.1"
     }
 }
+
