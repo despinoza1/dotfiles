@@ -1,0 +1,8 @@
+{
+  "name": "pty-live",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@xterm/headless": "^5.5.0"
+  }
+}

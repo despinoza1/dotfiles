@@ -1,6 +1,6 @@
 {
     "$schema": "https://pi.dev/schemas/settings.schema.json",
-    "lastChangelogVersion": "1.8.0",
+    "lastChangelogVersion": "1.10.0",
     "theme": "seoulbones",
     "externalEditor": "nvim",
     "defaultProvider": "xolotl",
@@ -44,7 +44,6 @@
         "showTerminalProgress": true
     },
     "extensionChangelogVersions": {
-        "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.1"
+        "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "51.1.1"
     }
 }
-

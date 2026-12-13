@@ -36,6 +36,7 @@
             "grep *": "allow",
             "rg *": "allow",
             "find *": "allow",
+            "find -delete *": "deny",
             "nl *": "allow",
             "wc *": "allow",
             "sort": "allow",
